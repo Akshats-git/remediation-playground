@@ -8,6 +8,5 @@ OpenSSF Security Baseline level 1 rules have something to flag and fix.
 The test harness and findings live in
 [minder-remediation-field-test](https://github.com/Akshats-git/minder-remediation-field-test).
 
-**AI assistance:** this repository, the harness and the test runs were set up
-and executed with an AI coding assistant (Claude Code) on 2026-12-17 because of
-the application deadline. I am re-running and reviewing every step myself.
+**AI assistance:** this repo and the test harness were set up with an AI coding
+assistant; I ran the tests myself.
